@@ -215,8 +215,8 @@ def main():
     conv = ConversationHandler(
         entry_points=[CommandHandler("محارم", start_ma7arem)],
         states={
-            CHOOSE_TYPE: [MessageHandler(filters.TEXT & \~filters.COMMAND, choose_type)],
-            CHOOSE_PERSON: [MessageHandler(filters.TEXT & \~filters.COMMAND, choose_person)],
+            CHOOSE_TYPE: [MessageHandler(filters.TEXT & ~filters.COMMAND, choose_type)],
+            CHOOSE_PERSON: [MessageHandler(filters.TEXT & ~filters.COMMAND, choose_person)],
         },
         fallbacks=[CommandHandler("cancel", cancel)],
     )
