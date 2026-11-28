@@ -224,7 +224,10 @@ async def cancel(update: Update, context: ContextTypes.DEFAULT_TYPE):
 def main():
     app = Application.builder().token(TOKEN).build()
     conv = ConversationHandler(
-        entry_points=[CommandHandler("ma7arem", start_ma7arem)],
+        entry_points=[
+    CommandHandler("ma7arem", start_ma7arem),
+    CommandHandler("6", start_ma7arem),
+],
         states={
             CHOOSE_TYPE: [MessageHandler(filters.TEXT & ~filters.COMMAND, choose_type)],
             CHOOSE_PERSON: [MessageHandler(filters.TEXT & ~filters.COMMAND, choose_person)],
