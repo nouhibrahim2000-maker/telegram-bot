@@ -235,5 +235,5 @@ def main():
     app.add_handler(MessageHandler(filters.PHOTO | filters.VIDEO | filters.ANIMATION, handle_media))
     app.run_polling()
 
-if _name_ == "__main__":
+if __name__ == "__main__":
     main()
